@@ -1,0 +1,8 @@
+{
+  "name": "NEXUS METER",
+  "description": "NEXUS METER — Smart Taxi Meter. A premium white-label multi-vendor taxi meter application featuring dynamic vendor branding, customizable fonts and meter backgrounds, high-accuracy GPS tracking, waiting charges, voice announcements, crash recovery, and PDF invoice generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
